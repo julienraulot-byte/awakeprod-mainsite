@@ -25,4 +25,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/redsky/"/></url>
   <url><loc>https://www.awakeprod.fr/redsky/privacy/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.awakeprod.fr/redsky/support/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.awakeprod.fr/dappa/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.awakeprod.fr/dappa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.awakeprod.fr/dappa/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/dappa/"/></url>
+  <url><loc>https://www.awakeprod.fr/dappa/fr/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.awakeprod.fr/dappa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.awakeprod.fr/dappa/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/dappa/"/></url>
+  <url><loc>https://www.awakeprod.fr/dappa/privacy/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.awakeprod.fr/dappa/support/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

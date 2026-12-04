@@ -22,6 +22,11 @@ export async function onRequest({ request, next }) {
     url.pathname = '/redsky' + (url.pathname.slice(1 + seg.length) || '/');
     return Response.redirect(url.toString(), 301);
   }
+  // /DAPPA, /Dappa... land on /dappa/ (Pages paths are case-sensitive).
+  if (seg !== 'dappa' && seg.toLowerCase() === 'dappa') {
+    url.pathname = '/dappa' + (url.pathname.slice(1 + seg.length) || '/');
+    return Response.redirect(url.toString(), 301);
+  }
   return next();
 }
 

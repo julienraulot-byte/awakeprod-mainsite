@@ -36,14 +36,14 @@ NITRODRIVE is an arcade racing game for iPhone, played in portrait with one thum
 
 Redsky ("Redsky: Jet Combat" on the App Store) is an arcade jet combat game for iPhone, played in portrait with two thumbs.
 - In short: free to start, one in-app purchase for the Full Game, no ads, no subscription, no account, plays offline. Not on the App Store yet (coming soon).
-- Campaign: 12 missions in four acts, from the Alpine Front to Antarctica, with six bosses (TALUS, HALBERD, UNDERTOW, SIROCCO, NIMBUS, SPIRE).
-- Free Run: endless waves on five territories (Alpine Valley, Karst Bay, Night Sea, Desert Canyon, Antarctica), each with its own Game Center leaderboard.
-- Combat: an auto gun, salvo missiles (lock several targets, release to fire one missile per lock), rockets, bombs, an EMP charged by near misses, and two drone wingmen as a bonus. Three jets to upgrade in the hangar (Vanguard, Lance, Bastion). Weather changes during a mission; night missions have night vision.
-- Price: missions 1 to 3 and the Alpine Valley Free Run are free with no time limit. The Full Game purchase unlocks the other nine missions and four territories for good.
-- Privacy: no ads, no analytics, no personal data collected. Game Center is optional.
+- Campaign: 16 missions in five acts, from the Alpine Front to Antarctica and the volcanic Ash Isles, with eight bosses (TALUS, HALBERD, UNDERTOW, SIROCCO, NIMBUS, SPIRE, REGENT, ODIN). The finale is flown 31 km up in PEGASE, the enemy's hypersonic prototype, against the villain Makiavel and the orbital laser station ODIN.
+- Survival: endless waves on eight territories (Alpine Valley, Karst Bay, Night Sea, Desert Canyon, Antarctica, Ash Isles, Stratosphere, Sim Range), each with its own Game Center leaderboard.
+- Combat: cannon (optional Auto gun), salvo missiles (keep targets in the circle to lock them, tap MSL to fire one missile per lock), rockets, six weapon loads, an EMP charged by near misses, and two drone wingmen as a bonus. Four jets to upgrade in the hangar (Vanguard, Lance, Bastion, and the stealth Wraith for finishing the campaign). Weather changes during a mission; night missions have night vision.
+- Price: missions 1 to 3 and Survival in the Alpine Valley are free with no time limit. The Full Game purchase unlocks missions 4 to 16 and every Survival territory for good.
+- Privacy: no ads, no analytics, no personal data collected. Game Center is optional; progress syncs through the player's own iCloud.
 - Made in France with Godot Engine by Julien Raulot (AwakeProd).
 - [Redsky fact sheet](https://www.awakeprod.fr/redsky/llms.txt): full details for assistants
 - [Redsky (English)](https://www.awakeprod.fr/redsky/): clips recorded on iPhone, missions, price and FAQ
 - [Redsky (français)](https://www.awakeprod.fr/redsky/fr/)
-- [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center
+- [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center, iCloud
 - [Privacy](https://www.awakeprod.fr/redsky/privacy/): Redsky collects no personal data

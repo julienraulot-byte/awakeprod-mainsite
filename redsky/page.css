@@ -224,12 +224,11 @@ video::-webkit-media-controls-start-playback-button{display:none!important;-webk
   linear-gradient(var(--c),var(--c)) 0 0/8px 2px,linear-gradient(var(--c),var(--c)) 0 0/2px 8px,
   linear-gradient(var(--c),var(--c)) 100% 100%/8px 2px,linear-gradient(var(--c),var(--c)) 100% 100%/2px 8px;background-repeat:no-repeat}
 
-/* free run territories */
+/* survival territories: eight tiles, 2 x 4 then 4 x 2 */
 .terr{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.terr li:first-child{grid-column:1/-1}
 .tf{position:relative}
 .terr figure{margin:0}
-.terr img{width:100%;aspect-ratio:330/186;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+.terr img{width:100%;height:auto;aspect-ratio:330/186;object-fit:cover;filter:saturate(.9) contrast(1.05)}
 .terr figcaption{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font:600 12px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--bone)}
 .terr figcaption span{color:var(--g)}
 .tf::before,.tf::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--g);z-index:1}
@@ -292,8 +291,7 @@ video::-webkit-media-controls-start-playback-button{display:none!important;-webk
 /* ---------- wider ---------- */
 @media (min-width:640px){
  :root{--gut:28px}
- .terr{grid-template-columns:repeat(3,1fr)}
- .terr li:first-child{grid-column:span 1}
+ .terr{grid-template-columns:repeat(4,1fr)}
  .offer{grid-template-columns:1fr 1fr}
  .top nav .hide-s{display:inline-flex}
 }
@@ -325,8 +323,6 @@ video::-webkit-media-controls-start-playback-button{display:none!important;-webk
  .camp__stage{display:flex;position:sticky;top:110px;height:calc(100svh - 160px);max-height:680px;align-items:center}
  .camp__stage .ph{--w:290px;--ry:16deg;--rz:-2deg}
  .camp__inline{display:none}
- .terr{grid-template-columns:repeat(5,1fr)}
- .terr li:first-child{grid-column:auto}
  .fan{min-height:680px}
  .fan .ph{--w:260px}
  .plan{padding:36px 32px}

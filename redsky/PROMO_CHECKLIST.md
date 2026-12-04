@@ -6,7 +6,7 @@ Not linked from the site. Served with `X-Robots-Tag: noindex`.
 
 - [ ] App Store id: once ASC gives it, replace every `href="#appstore"` in `redsky/index.html` and `redsky/fr/index.html`, uncomment the `apple-itunes-app` meta (smart banner) in both heads, add the store URL to `offers.url` and to the Organization `sameAs` in the JSON-LD, and replace "coming soon" in `/llms.txt` and `/redsky/llms.txt`.
 - [ ] Social accounts (TikTok, YouTube, X, Instagram, Reddit user): add their URLs to the Organization `sameAs` in the JSON-LD of both pages. There is no `sameAs` today because no account URL was found.
-- [ ] Share preview check: paste https://www.awakeprod.fr/redsky/ into the LinkedIn Post Inspector, the Facebook Sharing Debugger (also forces a cache refresh), iMessage and Discord. Expected: 1200x630 image `redsky/media/og.jpg` (`og-fr.jpg` on /fr/).
+- [ ] Share preview check: paste https://www.awakeprod.fr/redsky/ into the LinkedIn Post Inspector, the Facebook Sharing Debugger (also forces a cache refresh), iMessage and Discord. Expected: 1200x630 image `redsky/media/og-16.jpg` (`og-16-fr.jpg` on /fr/).
 - [ ] Rich results: run both pages through https://search.google.com/test/rich-results and https://validator.schema.org (VideoGame, FAQPage, VideoObject, BreadcrumbList).
 
 ## App Store (ASO)

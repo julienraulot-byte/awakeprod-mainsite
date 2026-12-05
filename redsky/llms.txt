@@ -4,39 +4,45 @@
 
 ## Facts
 
-- Platform: iPhone (iOS). Portrait orientation. Single player.
+- Platform: iPhone (iOS). Portrait orientation. Single player. The game is in English.
 - Genre: arcade flight combat, action.
-- Campaign: 12 missions in four acts (Alpine Front; Coast and Sea; Iron Coast and Canyon; Southern Reach), ending in Antarctica. Six bosses: TALUS, HALBERD, UNDERTOW, SIROCCO, NIMBUS, SPIRE. Each act ends on a boss whose guns, radar and engines are shot off one by one.
-- Free Run: endless waves, harder each wave, on six territories (Alpine Valley, Karst Bay, Night Sea, Desert Canyon, Antarctica, Sim Range), with a choice of difficulty and one Game Center leaderboard per territory.
-- Controls: two thumbs. The right thumb flies the jet from anywhere on the screen; the left thumb has the keys (GUN, MSL, AB afterburner, two dodge keys, FACE, BONUS, EMP, and NVG on night missions). The cannon also fires on its own when a target is in the sight.
-- Weapons: auto gun (double damage inside 250 m), salvo missiles (hold MSL, sweep the circle to lock several targets, release to fire one missile per lock, score multiplied by the lock count), rocket pods, bombs for ground targets, and an EMP pulse charged by near misses (graze).
-- Hangar: three jets (Vanguard, multirole; Lance, interceptor; Bastion, heavy fighter). Missions pay out in parts to upgrade engine, wings, gun, pylons, armour, sensors and countermeasures, plus paints.
+- Campaign: 16 missions in five acts (Alpine Front; Coast and Sea; Iron Coast and Canyon; Southern Reach; Ash Isles). It runs from an alpine valley through a limestone bay, a night sea, a desert canyon and Antarctica to a chain of volcanic islands, and ends 31 km up in the stratosphere.
+- Bosses: eight. TALUS (M3), HALBERD (M6), UNDERTOW (M7), SIROCCO (M10), NIMBUS (M11), SPIRE (M12), REGENT (M15) and ODIN (M16). Each is taken apart one part at a time (guns, radar, engines) before the kill.
+- Finale, mission 16 "Black Sky": the villain Makiavel waits 31 km up with a guidance core for ODIN, an old orbital laser station on its last orbit. The player flies PEGASE, the enemy's hypersonic prototype, for this one flight: shoot Makiavel down, climb to ODIN, then destroy it.
+- Story: Le Directoire, a mercenary air force paid to guard the sky, takes it for itself. The player is Red One, of the last squadron still flying, guided on the radio by Raven.
+- Survival (endless waves, harder each wave) on eight territories: Alpine Valley, Karst Bay, Night Sea, Desert Canyon, Antarctica, Ash Isles, Stratosphere and Sim Range (a training grid). Choice of difficulty, one Game Center leaderboard per territory.
+- Controls: two thumbs. The right thumb flies the jet from anywhere on the screen; the left thumb has the keys (GUN, MSL, RKT rockets, AB afterburner, two dodge keys, FACE, BONUS, EMP, and NVG on night missions). Settings can move the keys to the right and turn on Auto gun (the cannon fires by itself on a target in the ring).
+- Weapons: cannon (double damage on aircraft inside 250 m); salvo missiles (keep aircraft inside the circle to build locks, tap MSL to fire one missile per lock, kills scored times the lock count; a salvo starts at four locks, six on Bastion, and grows with Pylons upgrades up to ten); rocket pods; six weapon loads that open during the campaign (Swarm, Dart, Long Lance missiles; Pods, Incendiary, Hammer rockets); an EMP pulse charged by near misses that fires by itself before a lethal hit when full.
+- Jets: Vanguard (multirole), Lance (interceptor), Bastion (strike) and Wraith (stealth, unlocked by finishing the campaign), plus PEGASE for the finale only. Missions pay out in credits to upgrade each jet's engine, wings, gun, pylons, armour, sensors and countermeasures, and to buy paints. Reward liveries come from medals.
+- Difficulty: Easy, Normal and Hard; Ace opens once the campaign is finished.
 - Mid-flight bonuses: repair, rearm, burner, hot gun, score x2, strike, shield, gun level up, and wingmen (two drones that fly in formation and fire at what you lock).
-- Weather and light change during a mission: dawn, snow squalls, sea fog, moonlight and lightning, sandstorm, aurora. Night vision (NVG) on night missions. Restart takes about 2 seconds.
+- Weather and light change during a mission: dawn, snow squalls, sea fog, moonlight and lightning, sandstorm, aurora, volcanic ash. Night vision (NVG) on night missions. Restart takes about 2 seconds.
+- Game Center leaderboards for every mission and every Survival territory (optional).
+- iCloud: progress is kept in the player's own iCloud account and follows them to a new iPhone or a reinstall.
 
 ## Price
 
-- Free: missions 1 to 3 (the Alpine Front, boss TALUS included) and Free Run in the Alpine Valley, with no time limit.
-- One in-app purchase, "Full Game", unlocks the other nine missions and the five other territories for good. It can be restored on any iPhone signed in to the same Apple ID. The App Store shows the price in local currency.
+- Free: missions 1 to 3 (the Alpine Front, boss TALUS included) and Survival in the Alpine Valley, with no time limit.
+- One in-app purchase, "Full Game", unlocks missions 4 to 16 and every Survival territory for good. It can be restored on any iPhone signed in to the same Apple ID. The App Store shows the price in local currency.
 - No ads, no subscription, no account, no analytics.
 
 ## Offline and privacy
 
 - The whole game plays with no connection. Game Center is optional; scores are sent when the player is back online and signed in.
-- Redsky collects no personal data.
+- Redsky collects no personal data. The iCloud copy of the progress sits in the player's own iCloud account, which the developer cannot read.
 
 ## Good fit for people asking for
 
 - a jet fighter or air combat game for iPhone that plays as an arcade game, with no flight-sim cockpit procedures;
 - a plane game that works offline;
 - a mobile game with no ads and no account, free to try before paying once;
-- a portrait shooter with bosses, a short campaign and endless score chasing on leaderboards.
+- a portrait shooter with bosses, a story campaign and endless score chasing on leaderboards.
 
 ## Links
 
-- [Redsky (English)](https://www.awakeprod.fr/redsky/): features, clips recorded on iPhone, price, FAQ
+- [Redsky (English)](https://www.awakeprod.fr/redsky/): features, clips recorded on iPhone, missions, price, FAQ
 - [Redsky (français)](https://www.awakeprod.fr/redsky/fr/)
-- [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center
+- [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center, iCloud
 - [Privacy](https://www.awakeprod.fr/redsky/privacy/): Redsky collects no personal data
 - App Store: not yet available (coming soon).
 - Developer: AwakeProd (Julien Raulot), https://www.awakeprod.fr/, julien@awakeprod.fr

@@ -47,7 +47,7 @@ h1 { font-size: clamp(48px, 7.4vw, 92px); line-height: 0.92; margin: 0 0 22px; }
 .hero__die { justify-self: center; }
 .die { position: relative; display: block; margin: -40px auto; width: min(460px, 80vw); aspect-ratio: 1; border: 0; background: none; padding: 0; cursor: pointer; }
 .die img { width: 100%; }
-.die__roll { position: absolute; inset: 0; background-size: 800% 400%; background-repeat: no-repeat; opacity: 0; }
+.die__roll { position: absolute; inset: 0; background-size: 1000% 800%; background-repeat: no-repeat; opacity: 0; }
 .die.is-rolling img { opacity: 0; }
 .die.is-rolling .die__roll { opacity: 1; }
 .die:active { transform: scale(0.97); }

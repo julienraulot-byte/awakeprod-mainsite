@@ -28,11 +28,10 @@ p, li { text-wrap: pretty; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 .cond { font-family: "Barlow Condensed", "Barlow", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em; }
 
-/* Bandeau rouge : mot-symbole, n° de modèle, navigation. */
+/* Bandeau rouge : mot-symbole, navigation. */
 .band { background: var(--red); color: #fff; padding-top: env(safe-area-inset-top); }
 .band__in { display: flex; align-items: center; gap: 20px; min-height: 64px; }
 .band__wm { font-size: 34px; line-height: 1; text-decoration: none; }
-.band__no { font-size: 13px; border-left: 1.5px solid rgba(255,255,255,0.6); padding-left: 12px; }
 .band nav { margin-left: auto; display: flex; gap: 18px; font-weight: 600; font-size: 15px; }
 .band nav a { text-decoration: none; padding: 10px 0; }
 .band nav a:hover { text-decoration: underline; }
@@ -54,26 +53,24 @@ h1 { font-size: clamp(48px, 7.4vw, 92px); line-height: 0.92; margin: 0 0 22px; }
 .die:active { transform: scale(0.97); }
 .die__hint { display: block; text-align: center; font-size: 14px; color: var(--muted); margin-top: 6px; }
 
-/* Sections en « pièces de patron » : lettre A, B, C… à gauche, filet d'encre. */
-.piece { border-bottom: var(--rule); padding: 56px 0; }
-.piece__in { display: grid; grid-template-columns: 90px 1fr; gap: 24px; }
-.piece__letter { font-size: 64px; line-height: 0.9; color: var(--red); }
-h2 { font-size: clamp(34px, 4.6vw, 52px); line-height: 0.95; margin: 0 0 18px; }
+/* Sections : un titre, du texte, un filet d'encre entre elles. */
+.sec { border-bottom: var(--rule); padding: 72px 0; }
+h2 { font-size: clamp(34px, 4.6vw, 52px); line-height: 0.95; margin: 0 0 24px; }
 h3 { font-size: 22px; margin: 0 0 6px; }
-.piece p { max-width: 38em; margin: 0 0 14px; }
-.steps { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); border: var(--rule); }
-.steps li { padding: 20px; border-right: var(--rule); }
-.steps li:last-child { border-right: 0; }
-.steps b { display: block; font-size: 15px; color: var(--red); letter-spacing: 0.08em; margin-bottom: 6px; }
-.swipes { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; max-width: 34em; }
-.swipes li { display: flex; gap: 14px; align-items: baseline; border-bottom: 1.5px solid var(--ink); padding: 8px 0; }
-.swipes span { min-width: 7.5em; font-size: 19px; }
+.sec p { max-width: 38em; margin: 0 0 14px; }
+
+/* Captures entières, vues de loin : l'app telle qu'on la tient. */
+.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 8px; }
+.screens figure { margin: 0; }
+.screens img { width: 100%; max-width: 300px; border: var(--rule); background: var(--paper); }
+.screens figcaption { margin-top: 16px; max-width: 300px; font-size: 17px; }
+.screens b { font-weight: 600; }
 
 /* Prix : deux colonnes en tableau de patron. */
 .price { display: grid; grid-template-columns: 1fr 1fr; border: var(--rule); margin-top: 24px; }
 .price > div { padding: 24px; }
 .price > div + div { border-left: var(--rule); background: var(--tissue); }
-.price .amount { font-size: 44px; line-height: 1; margin: 6px 0 12px; }
+.price .amount { font-size: 28px; font-weight: 600; line-height: 1; margin: 4px 0 14px; }
 .price ul { margin: 0; padding-left: 1.1em; }
 
 /* FAQ */
@@ -108,14 +105,12 @@ h3 { font-size: 22px; margin: 0 0 6px; }
 @media (max-width: 760px) {
   body { font-size: 17px; }
   .band nav .hide-s { display: none; }
-  .band__no { display: none; }
   .hero__in { grid-template-columns: 1fr; padding-top: 36px; }
   .die { width: min(320px, 82vw); margin: -24px auto; }
-  .piece__in { grid-template-columns: 1fr; gap: 6px; }
-  .piece__letter { font-size: 44px; }
-  .steps, .price { grid-template-columns: 1fr; }
-  .steps li { border-right: 0; border-bottom: var(--rule); }
-  .steps li:last-child { border-bottom: 0; }
+  .sec { padding: 52px 0; }
+  .price { grid-template-columns: 1fr; }
+  .screens { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 68%; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; margin: 0 -24px; padding: 0 24px 8px; }
+  .screens figure { scroll-snap-align: start; }
   .price > div + div { border-left: 0; border-top: var(--rule); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -123,4 +118,4 @@ h3 { font-size: 22px; margin: 0 0 6px; }
   .die__hint { visibility: hidden; }
   .faq summary::after { transition: none; }
 }
-.shot { margin: 26px 0 0; border: var(--rule); background: #fafaf7; max-width: 720px; overflow: hidden; }
+

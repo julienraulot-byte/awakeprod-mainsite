@@ -2,7 +2,7 @@
 
 > DAPPA ("DAPPA: Outfit of the Day") is an iPhone app that picks an outfit from the clothes you own: you roll a die and it draws a top, a bottom and shoes, plus a layer when the season calls for one.
 
-- The wardrobe is drawn in 3D: clothes on rails, shoes in pairs on a shelf. You add a piece by choosing one of 128 illustrated shapes, a color and a pattern. No photos.
+- The wardrobe is drawn in 3D: clothes on rails, shoes in pairs on a shelf. You add a piece by choosing one of 131 illustrated shapes, a color and a pattern. No photos.
 - The draw follows stylists' rules on colors, seasons and style and skips clothes in the laundry basket. Swipe right to wear the outfit, up to keep it as a favorite, left to never see it again; the app learns from each swipe.
 - Dresses and jumpsuits, women's and men's wardrobes. Swap one piece by hand. Share an outfit as an image card.
 - Price: free with no limit on rolls. DAPPA Pro is a one-time in-app purchase (4.99 EUR in France, not a subscription): wardrobe stats (value, cost per wear, unworn pieces), three wardrobe decors, unlimited favorites (10 free) and a share card without logo.

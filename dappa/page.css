@@ -32,7 +32,7 @@ p, li { text-wrap: pretty; }
 .band { background: var(--red); color: #fff; padding-top: env(safe-area-inset-top); }
 .band__in { display: flex; align-items: center; gap: 20px; min-height: 64px; }
 .band__wm { font-size: 34px; line-height: 1; text-decoration: none; }
-.band__no { font-size: 13px; opacity: 0.85; border-left: 1.5px solid rgba(255,255,255,0.6); padding-left: 12px; }
+.band__no { font-size: 13px; border-left: 1.5px solid rgba(255,255,255,0.6); padding-left: 12px; }
 .band nav { margin-left: auto; display: flex; gap: 18px; font-weight: 600; font-size: 15px; }
 .band nav a { text-decoration: none; padding: 10px 0; }
 .band nav a:hover { text-decoration: underline; }

@@ -62,3 +62,10 @@ Redsky ("Redsky: Jet Combat" on the App Store) is an arcade jet combat game for 
 - [Redsky (français)](https://www.awakeprod.fr/redsky/fr/)
 - [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center, iCloud
 - [Privacy](https://www.awakeprod.fr/redsky/privacy/): Redsky collects no personal data
+
+## Other products, on their own sites
+
+- [HEXTAZE](https://hextaze.com/): live glitch video effects camera for iPhone, played on an XY pad and locked to the beat. Free, one in-app purchase. App Store: https://apps.apple.com/app/id6820555807
+- [Technipatch](https://technipatch.com/): editor for audiovisual system diagrams, on the web and on iPhone and iPad. App Store: https://apps.apple.com/app/id6823972488
+- [Devancel](https://devancel.com/): monitoring of French public tenders for audiovisual companies (web, in French).
+- [Invecter](https://invecter.com/): five apps for live sound, light, video and stage crews (Tools, Cues, Pads, Gear, HF). Not on the stores yet (coming soon).

@@ -1,6 +1,6 @@
 # Redsky
 
-> Redsky (App Store name "Redsky: Jet Combat") is an arcade jet combat game for iPhone, played in portrait. It is made in France by Julien Raulot (AwakeProd) with Godot Engine. Free to start, one in-app purchase for the full game, no ads, no account, plays offline. Not on the App Store yet (coming soon).
+> Redsky (App Store name "Redsky: Jet Combat") is an arcade jet combat game for iPhone, played in portrait. It is made in France by Julien Raulot (AwakeProd) with Godot Engine. Free to start, one in-app purchase for the full game, no ads, no account, plays offline. On the App Store: https://apps.apple.com/app/id6834934858
 
 ## Facts
 
@@ -44,5 +44,5 @@
 - [Redsky (français)](https://www.awakeprod.fr/redsky/fr/)
 - [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center, iCloud
 - [Privacy](https://www.awakeprod.fr/redsky/privacy/): Redsky collects no personal data
-- App Store: not yet available (coming soon).
+- App Store: https://apps.apple.com/app/id6834934858
 - Developer: AwakeProd (Julien Raulot), https://www.awakeprod.fr/, julien@awakeprod.fr

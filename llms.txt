@@ -50,7 +50,8 @@ NITRODRIVE is an arcade racing game for iPhone, played in portrait with one thum
 ## Redsky
 
 Redsky ("Redsky: Jet Combat" on the App Store) is an arcade jet combat game for iPhone, played in portrait with two thumbs.
-- In short: free to start, one in-app purchase for the Full Game, no ads, no subscription, no account, plays offline. Not on the App Store yet (coming soon).
+- In short: free to start, one in-app purchase for the Full Game, no ads, no subscription, no account, plays offline.
+- App Store: https://apps.apple.com/app/id6834934858
 - Campaign: 16 missions in five acts, from the Alpine Front to Antarctica and the volcanic Ash Isles, with eight bosses (TALUS, HALBERD, UNDERTOW, SIROCCO, NIMBUS, SPIRE, REGENT, ODIN). The finale is flown 31 km up in PEGASE, the enemy's hypersonic prototype, against the villain Makiavel and the orbital laser station ODIN.
 - Survival: endless waves on eight territories (Alpine Valley, Karst Bay, Night Sea, Desert Canyon, Antarctica, Ash Isles, Stratosphere, Sim Range), each with its own Game Center leaderboard.
 - Combat: cannon (optional Auto gun), salvo missiles (keep targets in the circle to lock them, tap MSL to fire one missile per lock), rockets, six weapon loads, an EMP charged by near misses, and two drone wingmen as a bonus. Four jets to upgrade in the hangar (Vanguard, Lance, Bastion, and the stealth Wraith for finishing the campaign). Weather changes during a mission; night missions have night vision.

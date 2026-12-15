@@ -22,8 +22,8 @@
 
 ## Price
 
-- Free: missions 1 to 3 (the Alpine Front, boss TALUS included) and Survival in the Alpine Valley, with no time limit.
-- One in-app purchase, "Full Game", unlocks missions 4 to 16 and every Survival territory for good. It can be restored on any iPhone signed in to the same Apple ID. The App Store shows the price in local currency.
+- Free: missions 1 to 5 (the Alpine Front with boss TALUS, then the first two Coast and Sea missions) and Survival in the Alpine Valley, with no time limit.
+- One in-app purchase, "Full Game", unlocks missions 6 to 16 and every Survival territory for good. It can be restored on any iPhone signed in to the same Apple ID. The App Store shows the price in local currency.
 - No ads, no subscription, no account, no analytics.
 
 ## Offline and privacy

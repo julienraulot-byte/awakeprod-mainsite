@@ -21,10 +21,15 @@
     if (e.isIntersecting) { e.target.classList.add('in'); eye.unobserve(e.target); }
   }), { rootMargin: '0px 0px -8% 0px' });
   $$('.rv').forEach(e => eye.observe(e));
+  let still = calm; const seen = new Map();
   const see = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting && !calm) run(e.target); else e.target.pause();
+    seen.set(e.target, e.isIntersecting); if (e.isIntersecting && !still) run(e.target); else e.target.pause();
   }), { rootMargin: '120px' });
   $$('video.loop').forEach(v => see.observe(v));
+  const stop = $('.stop'), word = stop.textContent;
+  const label = () => { stop.textContent = still ? stop.dataset.alt : word; };
+  stop.addEventListener('click', () => { still = !still; label(); seen.forEach((on, v) => { if (still) v.pause(); else if (on) run(v); }); });
+  label();
 
   const acc = $('.acc'), chs = $$('.ch');
   const fit = () => { const w = acc.clientWidth - 2 * parseFloat(getComputedStyle(acc).paddingLeft); acc.style.setProperty('--open', w * 9 / 13 + 'px'); };
@@ -37,6 +42,6 @@
     bs.forEach(x => x.setAttribute('aria-pressed', x === b));
     bt.textContent = $('p', b.parentNode).textContent;
     bv.poster = '/hybrid-breaker/media/' + b.dataset.v + '.webp'; bv.src = '/hybrid-breaker/media/' + b.dataset.v + '.mp4';
-    if (!calm) bv.play().catch(() => {});
+    if (!still) bv.play().catch(() => {});
   }));
 })();

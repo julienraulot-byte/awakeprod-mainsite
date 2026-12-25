@@ -35,4 +35,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/dappa/"/></url>
   <url><loc>https://www.awakeprod.fr/dappa/privacy/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.awakeprod.fr/dappa/support/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.awakeprod.fr/hybrid-breaker/</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.awakeprod.fr/hybrid-breaker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.awakeprod.fr/hybrid-breaker/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/hybrid-breaker/"/></url>
+  <url><loc>https://www.awakeprod.fr/hybrid-breaker/fr/</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.awakeprod.fr/hybrid-breaker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.awakeprod.fr/hybrid-breaker/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.awakeprod.fr/hybrid-breaker/"/></url>
+  <url><loc>https://www.awakeprod.fr/hybrid-breaker/privacy/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.awakeprod.fr/hybrid-breaker/support/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

@@ -64,6 +64,20 @@ Redsky ("Redsky: Jet Combat" on the App Store) is an arcade jet combat game for 
 - [Support](https://www.awakeprod.fr/redsky/support/): controls, the Full Game, restoring a purchase, Game Center, iCloud
 - [Privacy](https://www.awakeprod.fr/redsky/privacy/): Redsky collects no personal data
 
+## Hybrid Breaker
+
+Hybrid Breaker ("Hybrid Breaker: Cover Shooter") is a cover shooter for iPhone, played in portrait. Hold a thumb down to stand up and fire, let go to duck and reload.
+- 16 missions in five chapters (a port, an airport, an office tower, the underground, a dam), 13 bosses, a training course and a daily strike with its own ranking.
+- Seven guns found during the missions, five powers, eight weapon parts, night vision and thermal sights.
+- Price: chapter 1 (four missions) is free. One in-app purchase (4.99 EUR in France, not a subscription) opens the other twelve missions. No ads, no loot boxes.
+- Privacy: no account, no analytics. Plays offline. Game Center and iCloud are optional.
+- iOS 17 or later, iPhone only. The game is in English.
+- App Store: not yet available (coming soon).
+- [Hybrid Breaker (English)](https://www.awakeprod.fr/hybrid-breaker/): playable demo of the controls, missions, bosses, price and FAQ
+- [Hybrid Breaker (français)](https://www.awakeprod.fr/hybrid-breaker/fr/)
+- [Support](https://www.awakeprod.fr/hybrid-breaker/support/)
+- [Privacy](https://www.awakeprod.fr/hybrid-breaker/privacy/): Hybrid Breaker collects no personal data
+
 ## Other products, on their own sites
 
 - [HEXTAZE](https://hextaze.com/): live glitch video effects camera for iPhone, played on an XY pad and locked to the beat. Free, one in-app purchase. App Store: https://apps.apple.com/app/id6820555807

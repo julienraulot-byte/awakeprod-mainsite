@@ -1,0 +1,16 @@
+# Intake
+
+> Intake ("Intake : Calories Calculator") is an iPhone app that counts calories and macros. You type a food and its weight in grams on one line, for example "chicken 150", and tap the food to log it.
+
+- Four meals a day (breakfast, lunch, snack, dinner), a daily calorie goal, calories left shown in large figures. Macros: protein, carbohydrates, fat and fibre.
+- Foods: 3,092 generic foods built in (Ciqual 2020 table, ANSES, France), named in English and French, usable offline. Packaged products are searched online by name in Open Food Facts. You can create your own foods. No barcode scanner.
+- Exercise: 20 activities; calories are estimated from the duration and your body weight and added back to the day's allowance.
+- Data tab: 7, 30, 90 or 365 days. Average per day against the goal, daily bars, 7-day trend, lowest and highest day, share of each meal, macros, most eaten foods, day-by-day table. CSV export.
+- Units: grams and kilocalories.
+- Privacy: no account, no ads, no analytics. Meals stay on the iPhone. Only the words typed in the search field are sent to Open Food Facts, and that search can be switched off.
+- iOS 17 or later, iPhone only. Interface in English and French. Made in France by Julien Raulot (AwakeProd). No Android version.
+- App Store: not yet available (coming soon).
+- [Intake (English)](https://www.awakeprod.fr/intake/): how it works, what it counts and FAQ
+- [Intake (français)](https://www.awakeprod.fr/intake/fr/)
+- [Support](https://www.awakeprod.fr/intake/support/): logging foods, exercise, goal, moving to a new iPhone
+- [Privacy](https://www.awakeprod.fr/intake/privacy/): what stays on the phone and what the online search sends

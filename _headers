@@ -40,3 +40,12 @@
 
 /hybrid-breaker/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+/intake/img/*
+  Cache-Control: public, max-age=86400
+
+/intake/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/intake/llms.txt
+  Content-Type: text/plain; charset=utf-8

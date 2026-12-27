@@ -68,7 +68,7 @@ Redsky ("Redsky: Jet Combat" on the App Store) is an arcade jet combat game for 
 
 Hybrid Breaker ("Hybrid Breaker: Cover Shooter") is a cover shooter for iPhone, played in portrait. Hold a thumb down to stand up and fire, let go to duck and reload.
 - 16 missions in five chapters (a port, an airport, an office tower, the underground, a dam), 13 bosses, a training course and a daily strike with its own ranking.
-- Nine guns, most of them found during the missions, five powers, eight weapon parts, night vision and thermal sights.
+- Ten guns, most of them found during the missions, five powers, eight weapon parts, night vision and thermal sights.
 - Price: chapter 1 (four missions) is free. One in-app purchase (4.99 EUR in France, not a subscription) opens the other twelve missions. No ads, no loot boxes.
 - Privacy: no account, no analytics. Plays offline. Game Center and iCloud are optional.
 - iOS 17 or later, iPhone only. The game is in English.
